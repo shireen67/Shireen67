@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋, I'm Shireen Sultana Khan
 
-<!--
-**shireen67/Shireen67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 PHP Full Stack Web Developer | Laravel Specialist  
 
-Here are some ideas to get you started:
+I am a passionate full stack developer specializing in PHP and Laravel framework. I build secure, scalable, and high-performance web applications with modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Technical Skills
+
+**Frontend Development:**  
+HTML5, CSS3, JavaScript 
+
+**Backend Development:**  
+PHP, Laravel  
+
+**Database:**  
+MySQL  
+
+**Tools & Technologies:**  
+Git, GitHub, dreamweaver flash 8, xampp 
+
+---
+
+## 📌 Projects
+
+🔹 Laravel Blog Application  
+A dynamic blog system with authentication and CRUD functionality  
+🔗 Live Demo: https://your-link.com  
+
+🔹 E-commerce Website  
+Full stack shopping platform with cart and payment integration  
+🔗 Live Demo: https://your-link.com  
+
+🔹 User Management System  
+Admin dashboard to manage users and roles  
+🔗 Live Demo: https://your-link.com  
+
+---
+
+## 🌱 Currently Learning
+- Advanced Laravel  
+- API Development  
+- Authentication & Security  
+
+---
+
+## 🎯 Career Objective
+To work as a professional PHP/Laravel developer and contribute to scalable and impactful web applications.
+
+---
+
+## 📫 Contact me
+-linkedlin:https://www.linkedin.com/in/shireen-sultana-khan-66989b346
+- Email: thediya6295@gmail.com
+
+⭐ "Building secure and scalable web applications with passion."
