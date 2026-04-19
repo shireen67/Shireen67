@@ -34,7 +34,7 @@ Full stack shopping platform with cart and payment integration
 
 🔹 school_admission_System  
 Admin dashboard to manage users and roles  
-🔗 Live Demo: https://`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+🔗 live Demo:https://github.com/shireen67/smart-_future_-academy
 ---
 
 ## 🌱 Currently Learning
