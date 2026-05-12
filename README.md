@@ -24,9 +24,9 @@ Git, GitHub, dreamweaver flash 8, xampp
 
 ## 📌 Projects
 
-🔹 Laravel Blog Application  
-A dynamic blog system with authentication and CRUD functionality  
-🔗 Live Demo: https://your-link.com  
+🔹 urban city service plqtform
+A dynamic service platform system with authentication and CRUD functionality  
+🔗 Live Demo:  https://quickserve-frontend.onrender.com
 
 🔹 E-commerce Website  
 Full stack shopping platform with cart and payment integration  
