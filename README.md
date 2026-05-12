@@ -1,6 +1,6 @@
 # Hi 👋, I'm Shireen Sultana Khan
 
-🚀 PHP Full Stack Web Developer | Laravel Specialist  
+🚀 PHP Full Stack Web Developer | Laravel Specialist ,react.js and Node.js
 
 I am a passionate full stack developer specializing in PHP and Laravel framework. I build secure, scalable, and high-performance web applications with modern technologies.
 
@@ -9,16 +9,16 @@ I am a passionate full stack developer specializing in PHP and Laravel framework
 ## 💼 Technical Skills
 
 **Frontend Development:**  
-HTML5, CSS3, JavaScript 
+HTML5, CSS3, JavaScript ,react.js,bootstrap
 
 **Backend Development:**  
-PHP, Laravel  
+PHP, Laravel  ,Node.js
 
 **Database:**  
-MySQL  
+MySQL  ,Mongodb
 
 **Tools & Technologies:**  
-Git, GitHub, dreamweaver flash 8, xampp 
+Git, GitHub, dreamweaver flash 8, xampp,vs code,postman,render
 
 ---
 
@@ -52,5 +52,7 @@ To work as a professional PHP/Laravel developer and contribute to scalable and i
 ## 📫 Contact me
 -linkedlin:https://www.linkedin.com/in/shireen-sultana-khan-66989b346
 - Email: thediya6295@gmail.com
+- phone:9242927371
+- whatsapp:6295777252
 
 ⭐ "Building secure and scalable web applications with passion."
