@@ -30,12 +30,7 @@ A dynamic service platform system with authentication and CRUD functionality
 
 🔹 E-commerce Website  
 Full stack shopping platform with cart and payment integration  
-🔗 Live Demo: https://your-link.com  
-
-🔹 school_admission_System  
-Admin dashboard to manage users and roles  
-🔗 live Demo:https://github.com/shireen67/smart-_future_-academy
----
+🔗 Live Demo: https://outfitly-ygvh.onrender.com
 
 ## 🌱 Currently Learning
 - Advanced Laravel  
